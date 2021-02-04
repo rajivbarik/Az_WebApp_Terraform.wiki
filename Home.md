@@ -8,6 +8,16 @@ Client ----------> Azure Gateway ------> Load Balancer ------> VMs--------> DB
 ## On MAC OS
 
 ### Install Terraform using Homebrew
-$ brew tap hashicorp/tap
+`$ brew tap hashicorp/tap`
+
+`$ brew install hashicorp/tap/terraform`
+
+Requires xcode to be installed, install latest xcode from appstore
 <br>
-$ brew install hashicorp/tap/terraform
+May require to install gcc as well.
+
+`$ brew install gcc` 
+
+`$ xcode-select --install` 
+
+`$ brew install --build-from-source gcc`
