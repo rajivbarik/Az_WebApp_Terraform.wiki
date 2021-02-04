@@ -9,4 +9,5 @@ Client ----------> Azure Gateway ------> Load Balancer ------> VMs--------> DB
 
 ### Install Terraform using Homebrew
 $ brew tap hashicorp/tap
+<br>
 $ brew install hashicorp/tap/terraform
